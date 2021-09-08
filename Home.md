@@ -1,1 +1,1 @@
-Welcome to the WooCommerce Google Analytics Integration wiki! There's not actually much going on here: most relevant information is available in the README: <https://github.com/woocommerce/woocommerce-google-analytics-integration>
+Welcome to the WooCommerce Google Analytics Integration wiki! There's not actually much going on here: most relevant information and links are available in the README: <https://github.com/woocommerce/woocommerce-google-analytics-integration>
