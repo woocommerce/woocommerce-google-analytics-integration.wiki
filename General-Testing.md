@@ -2,7 +2,7 @@
 
 Prereqs: Configured WooCommerce with products and a valid payment processor (dev Stripe).
 
-Be sure to check the browser console as well as the WP debug log for erros.
+Be sure to check the browser console as well as the WP debug log for errors. Make sure there is no ad blockers in your browser.
 
 1. Settings
     - `Settings` link from the WCGA row on the Plugin page or WooCommerce → Integration → Google Analytics
