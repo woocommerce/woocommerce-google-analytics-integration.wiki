@@ -41,7 +41,7 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
         - Confirm `gtag( 'event', 'add_to_cart',`
         - In network panel:
             - Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
-            - Confirm multiple requests to `google-analytics.com/g/collect` with `en=view_list_item`
+            - Confirm multiple requests to `google-analytics.com/g/collect` with `en=view_item_list`
             - After clicking on an "Add to cart" button on the shop, confirm the request to `google-analytics.com/g/collect` with `en=add_to_cart`
             - After clicking on an individual product (not a variable product), confirm the request to `google-analytics.com/g/collect` with `en=select_content`
     - Click through to individual product page (not a variable product)
@@ -51,7 +51,7 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
         - Confirm `$( '.add_to_cart_button:not(.product_type_variable, .product_type_grouped)' ).on( 'click', function() { \n gtag( 'event', 'add_to_cart',`
         - In network panel:
             - Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
-            - Confirm multiple requests to `google-analytics.com/g/collect` with `en=view_list_item`
+            - Confirm multiple requests to `google-analytics.com/g/collect` with `en=view_item_list`
             - After clicking on an "Add to cart" button on the product, confirm the request to `google-analytics.com/g/collect` with `en=add_to_cart`
     - Go to the cart
         - Confirm general gtags
