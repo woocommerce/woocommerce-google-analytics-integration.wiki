@@ -52,6 +52,7 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
         - In network panel:
             - Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
             - Confirm multiple requests to `google-analytics.com/g/collect` with `en=view_item_list`
+            - Confirm _one_ request to `google-analytics.com/g/collect` with `en=view_item`
             - After clicking on an "Add to cart" button on the product, confirm the request to `google-analytics.com/g/collect` with `en=add_to_cart`
     - Go to the cart
         - Confirm general gtags
