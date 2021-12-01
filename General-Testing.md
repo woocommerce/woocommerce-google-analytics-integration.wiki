@@ -77,11 +77,13 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
     - Visit shop page:
         - Confirm the code `ga( 'create', 'G-28QSQJCS9D', 'auto' )` is inserted into the page, as well as `ga('send', 'event', 'Products', 'Add to Cart'` and `ga('send', 'pageview',`
     - Add an item to the cart
-        - Confirm the request to `http://www.google-analytics.com/collect` containing `ea=Add to Cart`
+        - Confirm the request to `http://www.google-analytics.com/collect` containing `ea=Add%20to%20Cart`
     - Click on a product
-        - Confirm the code `ga( 'create', 'G-28QSQJCS9D', 'auto' )` is inserted into the page, as well as `ga('send', 'event',` and `ga('send', 'pageview',`
+        - Confirm the code `ga( 'create', 'G-28QSQJCS9D', 'auto' )` is inserted into the page
+        - Confirm `ga('send', 'event', 'Products',…` for `.single_add_to_cart_button` and for `add_to_cart_button:not(…`
+        - Confirm `ga('send', 'pageview' )`
     - On cart and checkout
-        - Confirm the code `ga( 'create', 'G-28QSQJCS9D', 'auto' )` is inserted into the page, as well as `ga('send', 'event',` and `ga('send', 'pageview',`
+        - Confirm the code `ga( 'create', 'G-28QSQJCS9D', 'auto' )` is inserted into the page, as well as `ga('send', 'event', 'Products',…` and `ga('send', 'pageview')`
     - After completing checkout,
-        - Confirm the code `ga('ecommerce:addTransaction'`, `ga('ecommerce:addItem'` and `ga('ecommerce:send')` is inserted into the page
-        - Confirm the requests to `http://www.google-analytics.com/collect`, one with `t=transaction` and one with `t=item`
+        - Confirm the code `ga('ecommerce:addTransaction',…`, `ga('ecommerce:addItem',…` (for each item in the cart), and `ga('ecommerce:send')` is inserted into the page
+        - Confirm the requests to `http://www.google-analytics.com/collect`, one with `t=transaction`, on or more with `t=item` (according to number of items in the cart), and one with `t=pageview`
