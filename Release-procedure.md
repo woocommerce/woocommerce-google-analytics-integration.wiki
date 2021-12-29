@@ -81,4 +81,5 @@ It will output something like
 3. run this command `php woorelease.phar wporg:release --product_version=PRODUCT_VERSION --folder=RELEASE_FOLDER --zip_file=RELEASE_FOLDER/woocommerce-google-analytics-integration.zip --release https://github.com/woocommerce/woocommerce-google-analytics-integration/tree/trunk`
 
 RELEASE_FOLDER -> The folder you got in step 2.
+
 PRODUCT_VERSION -> The product version you used in the failed attempt. No need to increment it again. 
