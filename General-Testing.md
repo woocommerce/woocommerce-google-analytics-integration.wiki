@@ -11,7 +11,7 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
     - One or both of "Use Global Site Tag" or "Enable Universal Analytics" shows "Enhanced eCommerce"
     - "Enable Enhanced eCommerce" toggles the EEC options.
 2. Global Site tag
-    - Add a tracking code (valid Global Site Tag format, like `G-28QSQJCS9D`), Select "Use Global Site Tag" and all Tracking Options.
+    - Add a tracking code (valid Global Site Tag format, like `G-28QSQJCS9D`), Select "Use Global Site Tag" and all Tracking Options **EXCEPT "Accept Incoming Linker Parameters"**.
     - Enable "Enable Enhanced eCommerce" and all sub-options.
     - Visit non-store page (NOT AS ADMIN).
         - Confirm general gtag scripts:
@@ -41,13 +41,14 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
 
     - Visit shop page (with open Network panel and enable "Preserve log")
         - Confirm above general gtag scripts
-        - Confirm `gtag( 'event', 'view_item_list',` and `gtag( 'event', 'select_content',` for all products
-        - Confirm `gtag( 'event', 'add_to_cart',`
+        - Confirm multiple `gtag( 'event', 'view_item_list',` and multiple `gtag( 'event', 'select_content',` for each product
+        - Confirm single `gtag( 'event', 'add_to_cart',`
         - In network panel:
             - Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
-            - Confirm multiple requests to `google-analytics.com/g/collect` with `en=view_item_list`
+            - Confirm one POST request to `google-analytics.com/g/collect`, with `en=page_view` and multiple `en=view_item_list` in the **request payload** (Payload tab of network request)
             - After clicking on an "Add to cart" button on the shop, confirm the request to `google-analytics.com/g/collect` with `en=add_to_cart`
-            - After clicking on an individual product (not a variable product), confirm the request to `google-analytics.com/g/collect` with `en=select_content`
+            - **- NOTE: Not currently working, see [#208](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/208) -**
+            After clicking on an individual product (not a variable product), confirm the request to `google-analytics.com/g/collect` with `en=select_content` 
     - Click through to individual product page (not a variable product)
         - Confirm general gtags
         - Confirm `$( '.single_add_to_cart_button' ).on( 'click', function() { \n gtag( 'event', 'add_to_cart', {`
