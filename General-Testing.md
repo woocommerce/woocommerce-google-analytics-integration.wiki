@@ -45,7 +45,9 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
         - Confirm single `gtag( 'event', 'add_to_cart',`
         - In network panel:
             - Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
-            - Confirm one POST request to `google-analytics.com/g/collect`, with `en=page_view` and multiple `en=view_item_list` in the **request payload** (Payload tab of network request)
+            - Confirm one POST request to `google-analytics.com/g/collect`, with `en=page_view` and multiple `en=view_item_list` in the **request payload** (Payload tab of network request):
+
+              <img width="716" alt="image" src="https://user-images.githubusercontent.com/228780/165521312-821a66ae-b3a8-435c-9766-75545d4d7b85.png">
             - After clicking on an "Add to cart" button on the shop, confirm the request to `google-analytics.com/g/collect` with `en=add_to_cart`
             - **- NOTE: Not currently working, see [#208](https://github.com/woocommerce/woocommerce-google-analytics-integration/issues/208) -**
             After clicking on an individual product (not a variable product), confirm the request to `google-analytics.com/g/collect` with `en=select_content` 
@@ -56,9 +58,13 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
         - Confirm `$( '.add_to_cart_button:not(.product_type_variable, .product_type_grouped)' ).on( 'click', function() { \n gtag( 'event', 'add_to_cart',`
         - In network panel:
             - Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
-            - Confirm multiple requests to `google-analytics.com/g/collect` with `en=view_item_list`
-            - Confirm _one_ request to `google-analytics.com/g/collect` with `en=view_item`
-            - After clicking on an "Add to cart" button on the product, confirm the request to `google-analytics.com/g/collect` with `en=add_to_cart`
+            - Confirm either:
+                - Multiple requests to `google-analytics.com/g/collect` with `en=view_item_list`
+                - And _one_ request to `google-analytics.com/g/collect` with `en=view_item`
+
+                  **-OR-**
+                - One POST request to  `google-analytics.com/g/collect` with a payload of one `en=view_item` and multiple `en=view_item_list`
+            - After clicking on an "Add to cart" button on the product, confirm the request to `google-analytics.com/g/collect` with `en=add_to_cart` (either in the URL or in the payload)
     - Go to the cart
         - Confirm general gtags
         - Confirm `gtag( 'event', 'remove_from_cart', {`
