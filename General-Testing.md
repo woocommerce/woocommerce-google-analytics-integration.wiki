@@ -31,6 +31,10 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
             			'custom_map': {
             				'dimension1': 'logged_in'
             			},
+                                'linker':{
+					'domains': [],
+					'allow_incoming': false,
+				},
             			'logged_in': 'no'
             		} );
             ```
