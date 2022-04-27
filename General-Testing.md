@@ -99,3 +99,8 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
     - After completing checkout,
         - Confirm the code `ga('ecommerce:addTransaction',…`, `ga('ecommerce:addItem',…` (for each item in the cart), and `ga('ecommerce:send')` is inserted into the page
         - Confirm the requests to `http://www.google-analytics.com/collect`, one with `t=transaction`, on or more with `t=item` (according to number of items in the cart), and one with `t=pageview`
+
+### Note
+Another smoke testing section using the [WooCommerce Block](https://wordpress.org/plugins/woo-gutenberg-products-block) checkout wouldn't be a bad addition here.
+- Remove cart item
+- View item and select item events from product blocks
