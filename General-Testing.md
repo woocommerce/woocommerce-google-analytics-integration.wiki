@@ -9,7 +9,7 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
 - [ ] Deactivating the plugin doesn't cause errors.
 
 1. Settings
-    - [ ] `Settings` link from the WCGA row on the Plugin page or WooCommerce → Integration → Google Analytics
+    - [ ] `Settings` link from the WCGA row on the Plugin page or WooCommerce → Settings →  Integration → Google Analytics
     - [ ] Confirm it loads OK.
     - [ ] Checking "Use Global Site Tag" hides "Set Domain Name" and "Enable Universal Analytics"
     - [ ] One or both of "Use Global Site Tag" or "Enable Universal Analytics" shows "Enhanced eCommerce"
