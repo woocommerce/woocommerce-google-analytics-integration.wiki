@@ -4,6 +4,10 @@ Prereqs: Configured WooCommerce with products, and a valid payment processor (de
 
 Be sure to check the browser console as well as the WP debug log for errors. Make sure there is no ad blockers in your browser.
 
+0. Installation
+- [ ] Activating the plugin doesn't cause errors.
+- [ ] Deactivating the plugin doesn't cause errors.
+
 1. Settings
     - [ ] `Settings` link from the WCGA row on the Plugin page or WooCommerce → Integration → Google Analytics
     - [ ] Confirm it loads OK.
