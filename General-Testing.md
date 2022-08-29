@@ -67,7 +67,7 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
         - [ ] Confirm `gtag( 'event', 'remove_from_cart', {`
         - [ ] In network panel:
             - [ ] After removing an item from the cart, confirm the request to `google-analytics.com/g/collect` with `en=remove_from_cart`
-              **NOTE** Not working as of 2022-04-27
+              **NOTE** ~Not working as of 2022-04-27~ Confirmed working as of 2022-08-29.
     - [ ] Proceed to checkout
     - [ ] Place the order
         - [ ] Confirm general gtags
