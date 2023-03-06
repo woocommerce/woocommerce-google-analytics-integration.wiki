@@ -41,7 +41,7 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
     - [ ] Visit shop page (with open Network panel and enable "Preserve log")
         - [ ] Confirm above general gtag scripts
         - [ ] Confirm multiple `gtag( 'event', 'view_item_list',` and multiple `gtag( 'event', 'select_content',` for each product
-        - [ ] Confirm single `gtag( 'event', 'add_to_cart',`
+        - [ ] Confirm multiple `gtag( 'event', 'add_to_cart',`
         - [ ] In network panel:
             - [ ] Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
             - [ ] Confirm one POST request to `google-analytics.com/g/collect`, with `en=page_view` and multiple `en=view_item_list` in the **request payload** (Payload tab of network request):
@@ -51,9 +51,8 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
             After clicking on an individual product (not a variable product), confirm the request to `google-analytics.com/g/collect` with `en=select_content` 
     - [ ] Click through to individual product page (not a variable product)
         - [ ] Confirm general gtags
-        - [ ] Confirm `$( '.single_add_to_cart_button' ).on( 'click', function() { \n gtag( 'event', 'add_to_cart', {`
+        - [ ] Confirm `$( '.single_add_to_cart_button' ).on('click', function() {` and `gtag('event', 'add_to_cart', {"items": [item_data]})`
         - [ ] Confirm `gtag( 'event', 'view_item_list',` and `gtag( 'event', 'select_content',` for all related products
-        - [ ] Confirm `$( '.add_to_cart_button:not(.product_type_variable, .product_type_grouped)' ).on( 'click', function() { \n gtag( 'event', 'add_to_cart',`
         - [ ] In network panel:
             - [ ] Confirm request to `www.googletagmanager.com/gtag/js?id=G-28QSQJCS9D…`
             - [ ] Confirm either:
