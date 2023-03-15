@@ -92,6 +92,27 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
         - [ ] Confirm the code `ga('ecommerce:addTransaction',…`, `ga('ecommerce:addItem',…` (for each item in the cart), and `ga('ecommerce:send')` is inserted into the page
         - [ ] Confirm the requests to `http://www.google-analytics.com/collect`, one with `t=transaction`, on or more with `t=item` (according to number of items in the cart), and one with `t=pageview`
 
+4. Analytics Classic
+    - [ ] Return to the WCGA settings page and disable "Use Global Site Tag"
+    - [ ] Make sure "Enable Universal Analytics" is not selected.
+    - [ ] Disable "display advertising support"
+    - [ ] Leave the same GA ID (eg, `G-28QSQJCS9D`)
+    - [ ] Go to the shop
+    - [ ] See `<script type="text/javascript" async="" src="http://www.google-analytics.com/ga.js"></script>` is loaded.
+    - [ ] See ```var _gaq = _gaq || [];
+		_gaq.push(
+			['_setAccount', 'G-28QSQJCS9D'], ['_gat._anonymizeIp'],
+			['_setCustomVar', 1, 'logged-in', 'no', 1],
+			['_trackPageview']);
+
+
+			$( '.add_to_cart_button:not(.product_type_variable, .product_type_grouped)' ).on( 'click', function() {
+				_gaq.push(['_trackEvent', 'Products', 'Add to Cart', ($(this).data('product_sku')) ? ($(this).data('product_sku')) : ('#' + $(this).data('product_id'))]);
+			});
+```  
+    - [ ] Finish the order and see how `_gaq.push(['_addTrans` related code and the `_gaq.push(['_addItem',` for your purchased products are in the page and the network requests for the transaction are performed.
+
+
 ### Note
 
 Another smoke testing section using the [WooCommerce Block](https://wordpress.org/plugins/woo-gutenberg-products-block) checkout wouldn't be a bad addition here.
