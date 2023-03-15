@@ -98,8 +98,10 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
     - [ ] Disable "display advertising support"
     - [ ] Leave the same GA ID (eg, `G-28QSQJCS9D`)
     - [ ] Go to the shop
-    - [ ] See `<script type="text/javascript" async="" src="http://www.google-analytics.com/ga.js"></script>` is loaded.
-    - [ ] See ```var _gaq = _gaq || [];
+[ ] See http://www.google-analytics.com/ga.js` is loaded and this snippet is loaded
+
+```js
+var _gaq = _gaq || [];
 		_gaq.push(
 			['_setAccount', 'G-28QSQJCS9D'], ['_gat._anonymizeIp'],
 			['_setCustomVar', 1, 'logged-in', 'no', 1],
@@ -110,7 +112,8 @@ Be sure to check the browser console as well as the WP debug log for errors. Mak
 				_gaq.push(['_trackEvent', 'Products', 'Add to Cart', ($(this).data('product_sku')) ? ($(this).data('product_sku')) : ('#' + $(this).data('product_id'))]);
 			});
 ```  
-    - [ ] Finish the order and see how `_gaq.push(['_addTrans` related code and the `_gaq.push(['_addItem',` for your purchased products are in the page and the network requests for the transaction are performed.
+
+[ ] Finish the order and see how `_gaq.push(['_addTrans` related code and the `_gaq.push(['_addItem',` for your purchased products are in the page and the network requests for the transaction are performed.
 
 
 ### Note
