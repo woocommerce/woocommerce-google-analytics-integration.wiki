@@ -1,3 +1,15 @@
+## Release basics
+
+We start to use GitHub workflow to automate the process. You will still need to use `woorelease` locally and do a few steps manually in GitHub.
+
+1. Go to [Actions > Prepare New Release](https://github.com/woocommerce/woocommerce-google-analytics-integration/actions/workflows/prepare-release.yml).
+2. Open the _"Run workflow"_ dropdown, fill in the details, and click _"Run workflow"_ button.
+   
+<img width="540" alt="Screenshot 2023-10-03 at 12 49 55" src="https://github.com/woocommerce/woocommerce-google-analytics-integration/assets/5908855/a7d46859-bec1-4391-b482-8cc924e7f71e">
+
+3. Wait for the new release PR to be created by the _github-actions[bot]_.
+4. Follow the steps from the new PR. Some more hints and troubleshooting are provided below.
+
 ## Requirements
 
 ### Have the right node version loaded.
