@@ -8,12 +8,13 @@ Prereqs:
 ⚠️ Be sure to check the browser console as well as the WP debug log for errors. 
 ⚠️ Make sure there are no Ad blockers in your browser.
 ⚠️ For testing the tracking try in incognito without being logged in
+🧪 Means the test is covered in E2E tests
 
 **0. Installation** 🧪
 - [ ] 🧪 Activating the plugin doesn't cause errors.
 - [ ] 🧪 Deactivating the plugin doesn't cause errors.
 
-**1. Settings**🧪 
+**1. Settings**
 - [ ] 🧪 Go to `Settings` ( WooCommerce → Settings →  Integration → Google Analytics )
 - [ ] 🧪 Confirm it loads OK.
 - [ ] Confirm that "Product Identification" appears and you can select between Product ID and SKU
