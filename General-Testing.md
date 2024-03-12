@@ -5,10 +5,10 @@ Prereqs:
 - Configured WooCommerce with products, and a valid payment processor (dev Stripe, or cash on delivery option in WC Settings > Payments) so that you can complete checkout.
 - Recommended (you can also check the requests manually tho) to use a debugger tool like [Google Analytics Debugger Extension](https://chromewebstore.google.com/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna) or [Tag Assistant (official)](https://tagassistant.google.com/)
 
-⚠️ Be sure to check the browser console as well as the WP debug log for errors. 
-⚠️ Make sure there are no Ad blockers in your browser.
-⚠️ For testing the tracking try in incognito without being logged in
-🧪 Means the test is covered in E2E tests
+- ⚠️ Be sure to check the browser console as well as the WP debug log for errors. 
+- ⚠️ Make sure there are no Ad blockers in your browser.
+- ⚠️ For testing the tracking try in incognito without being logged in
+- 🧪 Means the test is covered in E2E tests
 
 **0. Installation** 🧪
 - [ ] 🧪 Activating the plugin doesn't cause errors.
