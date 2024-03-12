@@ -7,7 +7,7 @@ Prereqs:
 
 - ⚠️ Be sure to check the browser console as well as the WP debug log for errors. 
 - ⚠️ Make sure there are no Ad blockers in your browser.
-- ⚠️ For testing the tracking try in incognito without being logged in
+- ⚠️ For testing the tracking try in incognito or without being logged in as admin
 - 🧪 Means the test is covered in E2E tests
 
 **0. Installation** 🧪
