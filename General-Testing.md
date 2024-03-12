@@ -13,7 +13,7 @@ Prereqs:
 - [ ] 🧪 Activating the plugin doesn't cause errors.
 - [ ] 🧪 Deactivating the plugin doesn't cause errors.
 
-**1. Settings**
+**1. Settings**🧪 
 - [ ] 🧪 Go to `Settings` ( WooCommerce → Settings →  Integration → Google Analytics )
 - [ ] 🧪 Confirm it loads OK.
 - [ ] Confirm that "Product Identification" appears and you can select between Product ID and SKU
