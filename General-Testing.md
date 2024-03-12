@@ -9,23 +9,24 @@ Prereqs:
 ⚠️ Make sure there are no Ad blockers in your browser.
 ⚠️ For testing the tracking try in incognito without being logged in
 
-**0. Installation**
-- [ ] Activating the plugin doesn't cause errors.
-- [ ] Deactivating the plugin doesn't cause errors.
-- [ ] Installing the plugin without its dependencies produces errors.
+**0. Installation** 🧪
+- [ ] 🧪 Activating the plugin doesn't cause errors.
+- [ ] 🧪 Deactivating the plugin doesn't cause errors.
 
 **1. Settings**
-- [ ] Go to `Settings` ( WooCommerce → Settings →  Integration → Google Analytics )
-- [ ] Confirm it loads OK.
+- [ ] 🧪 Go to `Settings` ( WooCommerce → Settings →  Integration → Google Analytics )
+- [ ] 🧪 Confirm it loads OK.
 - [ ] Confirm that "Product Identification" appears and you can select between Product ID and SKU
 - [ ] Confirm that "Google Analytics Tracking ID" field appears. Add a test tracking like: `G-28QSQJCS9D`
 - [ ] Select all: "Display Advertising" Support, Purchase Transactions, Add to Cart Events, Remove from Cart Events, Product Impressions from Listing Pages, Product Clicks from Listing Pages, Product Detail Views,  Checkout Process Initiated 
  
-**2. Check scrips and data is loaded**
-- [ ] `google-tag-manager-js` script is loading async https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX
-- [ ] `woocommerce-google-analytics-integration-js-before` script is loaded with all the WCGAI config
-- [ ] `woocommerce-google-analytics-integration-js` script is loaded the main file
-- [ ] `woocommerce-google-analytics-integration-js-after` script is loaded with all the trackingClassic config
+**2. Check scrips and data is loaded** 🧪
+- [ ] 🧪 As guest or not admin. check `google-tag-manager-js` script is loading async https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX
+- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js-before` script is loaded with all the WCGAI config
+- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js` script is loaded the main file
+- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js-after` script is loaded with all the trackingClassic config
+- [ ] 🧪 As guest or not admin. Go to shop and verify `page_view` is sent
+- [ ] 🧪 Log as admin. None of those scripts should be attached.
 
 **3. Check consent**
 - [ ] Check that the default consent is enabled 
@@ -87,43 +88,47 @@ add_filter( 'woocommerce_ga_gtag_consent_modes', function ( $consent_modes ) {
 	} );
 ```
 
-
-**4. Check default theme shop page events**
-
-- [ ] Go to that page and verify that `view_item_list` is being triggered for the products in the grid.
-- [ ] Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
-- [ ] Click on the product image in one of the products and verify that `select_contnent` is being triggered.
+**4. Check default theme shop page events** 
+- [ ] 🧪 Go to that page and verify that `view_item_list` is being triggered for the products in the grid.
+- [ ] 🧪 Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
+- [ ] Click on the product image in one of the products and verify that `select_content` is being triggered.
 
 **5. Check blocks (Products Beta) events**
 
 Prereqs. Create a page with "Poducts Beta" block on it.
-Repeat the steps defined in step 4.
+- [ ] 🧪 Go to that page and verify that `view_item_list` is being triggered for the products in the grid.
+- [ ] 🧪 Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
+- [ ] Click on the product image in one of the products and verify that `select_content` is being triggered.
 
 **6. Check blocks (All Products) events**
 
 Prereqs. Create a page with "All Products" block on it.
-Repeat the steps defined in step 4.
+- [ ] 🧪 Go to that page and verify that `view_item_list` is being triggered for the products in the grid.
+- [ ] 🧪 Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
+- [ ] Click on the product image in one of the products and verify that `select_content` is being triggered.
 
 **7. Check triggers (Classic pages) events**
 
 Prereqs. Create a page with [products] shortcode on it.
-Repeat the steps defined in step 4.
+- [ ] 🧪 Go to that page and verify that `view_item_list` is being triggered for the products in the grid.
+- [ ] 🧪 Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
+- [ ] Click on the product image in one of the products and verify that `select_content` is being triggered.
 
 **8. Check Single product page events**
-- [ ] In the single product page check that `view_item` is triggered.
-- [ ] In the single product page check that `view_item_list` is triggered for the related items.
-- [ ] Add one of those related items to the cart. Verify `add_to_cart` is being triggered.
-- [ ] Click on the name of one of those related items. Verify that `select_contnent` is being triggered.
-- [ ] In the single product page. Add the item to cart. Verify `add_to_cart` is being triggered. 
+- [ ] 🧪 In the single product page check that `view_item` is triggered.
+- [ ] 🧪 In the single product page check that `view_item_list` is triggered for the related items.
+- [ ] 🧪  Add one of those related items to the cart. Verify `add_to_cart` is being triggered.
+- [ ] Click on the name of one of those related items. Verify that `select_content` is being triggered.
+- [ ] 🧪 In the single product page. Add the item to cart. Verify `add_to_cart` is being triggered. 
+- [ ] 🧪 In a variable page. Add the item to cart. Verify `add_to_cart` is being triggered. 
 
 **8. Check Cart**
-- [ ] Open the cart on the side and remove an item. Verify that `remove_from_cart` event was triggered.
-- [ ] Go to the cart page and remove an item. Verify that `remove_from_cart` event was triggered.
+- [ ] 🧪 Open the cart on the side and remove an item. Verify that `remove_from_cart` event was triggered.
+- [ ] 🧪 Go to the cart page and remove an item. Verify that `remove_from_cart` event was triggered.
 
 **8. Check Purchase**
-- [ ] Add an item to the cart. And go to Checkout. Verify that `begin_checkout` was triggered.
-- [ ] Filling the checkout. Dont click on "Place the order". Verify that `form_start` was triggered.
-- [ ] Place the order. Verify that `purchase` was triggered.
+- [ ] 🧪 Add an item to the cart. And go to Checkout. Verify that `begin_checkout` was triggered.
+- [ ] 🧪 Place the order. Verify that `purchase` was triggered.
 
 **9. Disabling events**
 - [ ] Go to Settings and uncheck everything in "Event Tracking" section.
