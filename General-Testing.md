@@ -15,20 +15,21 @@ Prereqs:
 - [ ] Installing the plugin without its dependencies produces errors.
 
 **1. Settings**
-    - [ ] Go to `Settings` ( WooCommerce → Settings →  Integration → Google Analytics )
-    - [ ] Confirm it loads OK.
-    - [ ] Confirm that "Product Identification" appears and you can select between Product ID and SKU
-    - [ ] Confirm that "Google Analytics Tracking ID" field appears. Add a test tracking like: `G-28QSQJCS9D`
-    - [ ] Select all: "Display Advertising" Support, Purchase Transactions, Add to Cart Events, Remove from Cart Events, Product Impressions from Listing Pages, Product Clicks from Listing Pages, Product Detail Views,  Checkout Process Initiated 
+- [ ] Go to `Settings` ( WooCommerce → Settings →  Integration → Google Analytics )
+- [ ] Confirm it loads OK.
+- [ ] Confirm that "Product Identification" appears and you can select between Product ID and SKU
+- [ ] Confirm that "Google Analytics Tracking ID" field appears. Add a test tracking like: `G-28QSQJCS9D`
+- [ ] Select all: "Display Advertising" Support, Purchase Transactions, Add to Cart Events, Remove from Cart Events, Product Impressions from Listing Pages, Product Clicks from Listing Pages, Product Detail Views,  Checkout Process Initiated 
  
 **2. Check scrips and data is loaded**
-    - [ ] `google-tag-manager-js` script is loading async https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX
-    - [ ] `woocommerce-google-analytics-integration-js-before` script is loaded with all the WCGAI config
-    - [ ] `woocommerce-google-analytics-integration-js` script is loaded the main file
-    - [ ] `woocommerce-google-analytics-integration-js-after` script is loaded with all the trackingClassic config
+- [ ] `google-tag-manager-js` script is loading async https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX
+- [ ] `woocommerce-google-analytics-integration-js-before` script is loaded with all the WCGAI config
+- [ ] `woocommerce-google-analytics-integration-js` script is loaded the main file
+- [ ] `woocommerce-google-analytics-integration-js-after` script is loaded with all the trackingClassic config
 
-**3. Check consent **
-    - [ ] Check that the default consent is enabled 
+**3. Check consent**
+- [ ] Check that the default consent is enabled 
+
 ```
 gtag("consent", "default", {
   analytics_storage: "denied",
@@ -87,7 +88,7 @@ add_filter( 'woocommerce_ga_gtag_consent_modes', function ( $consent_modes ) {
 ```
 
 
-**4. Check default theme shop page events **
+**4. Check default theme shop page events**
 
 - [ ] Go to that page and verify that `view_item_list` is being triggered for the products in the grid.
 - [ ] Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
