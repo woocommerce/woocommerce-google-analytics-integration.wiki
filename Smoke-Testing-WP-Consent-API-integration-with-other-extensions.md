@@ -3,7 +3,7 @@
 In general, we do not have the capacity to support integration with so many the extensions in the wild.
 
 That's why we stick to [WP Consent API](https://wordpress.org/plugins/wp-consent-api/), which should act as somewhat of a "standard" API for others to integrate.
-We have synthetic WP Consent API checks in our automated and manual testing.
+We have synthetic WP Consent API checks in our automated and [manual](https://github.com/woocommerce/woocommerce-google-analytics-integration/wiki/General-Testing#12-wp-consent-api-integration) testing.
 
 However, to ensure it delivers real value to merchants, we would like to check that there is an extension serving the UI that works over WP Consent API integration.
 
