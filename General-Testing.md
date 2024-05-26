@@ -141,3 +141,22 @@ Prereqs. Create a page with [products] shortcode on it.
 - [ ] Verify that `begin_checkout` is not triggered.
 - [ ] Verify that `purchase` is not triggered.
 
+**10. WP Consent API integration**
+
+**:warning: :building_construction: This feature is still under development in https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/425** 
+
+- [ ] Install & activate WP Consent API extension `wp plugin install wp-consent-api --activate`
+- [ ] (optional) Install Autoptimize plugin `wp plugin install autoptimize  --activate`
+- [ ] Go to the shop page. Verify in TA that `view_item_list` is being triggered with all _"Denied"_ consent.
+- [ ] In browser dev tools execute `wp_set_consent('statistics', 'allow')`. Verify that `analytics_storage` consent was updated.
+- [ ] Add item to the cart. Verify that `add_to_cart` is being triggered with updated consent.
+- [ ] Reload the page. Verify in TA that `view_item_list` is being triggered with _"Granted"_ consent.
+- [ ] In browser dev tools execute `wp_set_consent('marketing', 'allow')`. Verify that `ad_storage, ad_user_data, ad_personalization` consent was updated.
+- [ ] Add item to the cart. Verify that `add_to_cart` is being triggered with updated consent.
+- [ ] Reload the page. Verify in TA that `view_item_list` is being triggered with all _"Granted"_ consent.
+- [ ] In browser dev tools execute `wp_set_consent('statistics', 'deny')`. Verify that `analytics_storage` consent was updated.
+- [ ] Add item to the cart. Verify that `add_to_cart` is being triggered with updated consent.
+- [ ] Reload the page. Verify in TA that `view_item_list` is being triggered with _"Denied"_ `analytics_storage` consent.
+
+
+
