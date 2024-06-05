@@ -22,10 +22,10 @@ Prereqs:
 - [ ] Select all: "Display Advertising" Support, Purchase Transactions, Add to Cart Events, Remove from Cart Events, Product Impressions from Listing Pages, Product Clicks from Listing Pages, Product Detail Views,  Checkout Process Initiated 
  
 #### 2. Check scrips and data is loaded 🧪
-- [ ] 🧪 As guest or not admin. check `google-tag-manager-js` script is loading async https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX
-- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js-before` script is loaded with all the WCGAI config
-- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js` script is loaded the main file
-- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-data-js-after` script is loaded with all the ` window.ga4w` config: i.e for the cart page: `window.ga4w = { data: {"cart":{"items":[{"id":9154,"name":"Incredible Bronze Watch"`
+- [ ] 🧪 As guest or not admin. Check `google-tag-manager-js` script is loading async https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX
+- [ ] 🧪 As guest or not admin. Check `woocommerce-google-analytics-integration-gtag-js-after` script is loaded with all the gtag config: `gtag("config", "G-XXXX", {"track_404":true,"allow_google_signals":true,"logged_in":false,"linker":{"domains":[],"allow_incoming":false},"custom_map":{"dimension1":"logged_in"}});`
+- [ ] 🧪 As guest or not admin. Check `woocommerce-google-analytics-integration-js` script is loaded the main file
+- [ ] 🧪 As guest or not admin. Check `woocommerce-google-analytics-integration-data-js-after` script is loaded with all the ` window.ga4w` config: i.e for the cart page: `window.ga4w = { data: {"cart":{"items":[{"id":9154,"name":"Incredible Bronze Watch"`
 - [ ] 🧪 As guest or not admin. Go to shop and verify `page_view` is sent
 - [ ] 🧪 Log as admin. None of those scripts should be attached.
 
