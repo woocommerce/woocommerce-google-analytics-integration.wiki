@@ -113,8 +113,6 @@ Prereqs. Create a page with [products] shortcode on it.
 
 #### 12. WP Consent API integration
 
-**:warning: :building_construction: This feature is still under development in https://github.com/woocommerce/woocommerce-google-analytics-integration/pull/425** 
-
 - [ ] Install & activate WP Consent API extension `wp plugin install wp-consent-api --activate`
 - [ ] (optional) Install Autoptimize plugin `wp plugin install autoptimize  --activate`
 - [ ] Go to the shop page. Verify in TA that `view_item_list` is being triggered with all _"Denied"_ consent.
