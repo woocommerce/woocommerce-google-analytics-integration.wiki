@@ -25,7 +25,7 @@ Prereqs:
 - [ ] 🧪 As guest or not admin. check `google-tag-manager-js` script is loading async https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX
 - [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js-before` script is loaded with all the WCGAI config
 - [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js` script is loaded the main file
-- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-js-after` script is loaded with all the trackingClassic config
+- [ ] 🧪 As guest or not admin. check `woocommerce-google-analytics-integration-data-js-after` script is loaded with all the ` window.ga4w` config: i.e for the cart page: `window.ga4w = { data: {"cart":{"items":[{"id":9154,"name":"Incredible Bronze Watch"`
 - [ ] 🧪 As guest or not admin. Go to shop and verify `page_view` is sent
 - [ ] 🧪 Log as admin. None of those scripts should be attached.
 
