@@ -113,6 +113,25 @@ Prereqs. Create a page with [products] shortcode on it.
 
 #### 12. WP Consent API integration
 
+**⚠️ Note:** Consent defaults are only set for the EEA regions. If running these tests from a country where defaults are not set then a VPN can be used or alternatively set defaults for your country using the following filter.
+
+```php
+add_filter(
+	'woocommerce_ga_gtag_consent_modes',
+	function ( $consent_modes ) {
+		$consent_modes[] =
+			array(
+				'ad_storage'         => 'denied',
+				'ad_user_data'       => 'denied',
+				'ad_personalization' => 'denied',
+				'analytics_storage'  => 'denied',
+				'region'             => array( 'GB' ), // <-- Set your country code here
+			);
+	return $consent_modes;
+	}
+);
+```
+
 - [ ] Install & activate WP Consent API extension `wp plugin install wp-consent-api --activate`
 - [ ] (optional) Install Autoptimize plugin `wp plugin install autoptimize  --activate`
 - [ ] Go to the shop page. Verify in TA that `view_item_list` is being triggered with all _"Denied"_ consent.
