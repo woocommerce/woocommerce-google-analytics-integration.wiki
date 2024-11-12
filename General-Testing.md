@@ -64,9 +64,9 @@ add_filter( 'woocommerce_ga_gtag_consent_modes', function ( $consent_modes ) {
 - [ ] 🧪 Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
 - [ ] Click on the product image in one of the products and verify that `select_content` is being triggered.
 
-#### 5. Check blocks (Products Beta) events
+#### 5. Check blocks (Products Collection) events
 
-Prereqs. Create a page with "Poducts Beta" block on it.
+Prereqs. Create a page with "Products Collection" block on it.
 - [ ] 🧪 Go to that page and verify that `view_item_list` is being triggered for the products in the grid.
 - [ ] 🧪 Click on Add to Cart in one of the products and verify `add_to_cart` is being triggered.
 - [ ] Click on the product image in one of the products and verify that `select_content` is being triggered.
